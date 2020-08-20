@@ -4,16 +4,10 @@
 
 This is a Wordpress plugin with `composer` support.
 
-## Deployment
+## Download
 
-```sh
-# install dependencies:
-yarn install
-composer install --no-dev --optimize-autoloader
+Grab the latest compiled version from our [releases page](https://github.com/flayyer/flayyer-wp/releases). Here is the direct link:
 
-# to create a release tag:
-yarn version
+[📦 flayyer-wordpress-plugin.zip](https://github.com/flayyer/flayyer-wp/releases/latest/download/flayyer-wordpress-plugin.zip)
 
-# build zip:
-yarn build
-```
+Go to your Wordpress admin panel and install the plugin by uploading it from the plugins page. Here is the official documentation: https://wordpress.org/support/article/managing-plugins/#manual-upload-via-wordpress-admin

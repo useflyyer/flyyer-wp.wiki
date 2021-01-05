@@ -11,3 +11,15 @@ Grab the latest compiled version from our [releases page](https://github.com/fla
 [📦 flayyer-wordpress-plugin.zip](https://github.com/flayyer/flayyer-wp/releases/latest/download/flayyer-wordpress-plugin.zip)
 
 Go to your Wordpress admin panel and install the plugin by uploading it from the plugins page. Here is the official documentation: https://wordpress.org/support/article/managing-plugins/#manual-upload-via-wordpress-admin
+
+## Install
+
+After downloading the package, install it using the upload method on your Wordpress Admin:
+
+![Install image demo](https://github.com/flayyer/flayyer-wp/blob/master/.github/assets/install.png?raw=true)
+
+## Usage
+
+Setup the values of your Flayyer account.
+
+![Demo view usage](https://github.com/flayyer/flayyer-wp/blob/master/.github/assets/view.png?raw=true)

@@ -16,10 +16,10 @@ Go to your Wordpress admin panel and install the plugin by uploading it from the
 
 After downloading the package, install it using the upload method on your Wordpress Admin:
 
-![Install image demo](https://github.com/flayyer/flayyer-wp/blob/master/.github/assets/install.png?raw=true)
+![Install image demo](https://raw.githubusercontent.com/flayyer/flayyer-wp/master/.github/assets/install.png)
 
 ## Usage
 
 Setup the values of your Flayyer account.
 
-![Demo view usage](https://github.com/flayyer/flayyer-wp/blob/master/.github/assets/view.png?raw=true)
+![Demo view usage](https://raw.githubusercontent.com/flayyer/flayyer-wp/master/.github/assets/view.png)

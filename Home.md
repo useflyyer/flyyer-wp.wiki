@@ -4,6 +4,8 @@
 
 This is a Wordpress plugin with `composer` support.
 
+Check out our official guide here: https://docs.flayyer.com/guides/php/wordpress
+
 ## Download
 
 Grab the latest compiled version from our [releases page](https://github.com/flayyer/flayyer-wp/releases). Here is the direct link:
